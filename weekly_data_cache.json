@@ -1,0 +1,587 @@
+{
+  "('Glendale - Galleria Way', 'dintaifung')": {
+    "store_id": "glendale",
+    "b_name": "Glendale - Galleria Way",
+    "chain": "dintaifung",
+    "weekly_trends": [
+      {
+        "week_label": "This Week",
+        "week_start": "2025-11-23",
+        "week_end": "2025-11-29",
+        "metrics": {
+          "total_orders": 6030,
+          "total_sales": 450207.58,
+          "aov": 74.66,
+          "error_rate": 2.63,
+          "inaccurate_orders": 95,
+          "cancelled_orders": 47,
+          "missed_orders": 15,
+          "downtime_pct": 0.06,
+          "avg_wait_time": 2.6,
+          "one_star_pct": 0.3,
+          "avg_rating": 4.89
+        },
+        "platform_breakdown": [
+          {
+            "platform": "DoorDash",
+            "orders": 2713,
+            "sales": 202593.41,
+            "error_rate": 2.41
+          },
+          {
+            "platform": "UberEats",
+            "orders": 2110,
+            "sales": 157572.65,
+            "error_rate": 2.72
+          },
+          {
+            "platform": "Grubhub",
+            "orders": 1206,
+            "sales": 90041.52,
+            "error_rate": 2.25
+          }
+        ]
+      },
+      {
+        "week_label": "Last Week",
+        "week_start": "2025-11-16",
+        "week_end": "2025-11-22",
+        "metrics": {
+          "total_orders": 6107,
+          "total_sales": 472796.07,
+          "aov": 77.42,
+          "error_rate": 2.73,
+          "inaccurate_orders": 100,
+          "cancelled_orders": 50,
+          "missed_orders": 16,
+          "downtime_pct": 0.06,
+          "avg_wait_time": 2.7,
+          "one_star_pct": 0.3,
+          "avg_rating": 4.82
+        },
+        "platform_breakdown": [
+          {
+            "platform": "DoorDash",
+            "orders": 2748,
+            "sales": 212758.23,
+            "error_rate": 2.78
+          },
+          {
+            "platform": "UberEats",
+            "orders": 2137,
+            "sales": 165478.62,
+            "error_rate": 3.04
+          },
+          {
+            "platform": "Grubhub",
+            "orders": 1221,
+            "sales": 94559.21,
+            "error_rate": 2.32
+          }
+        ]
+      },
+      {
+        "week_label": "2 Weeks Ago",
+        "week_start": "2025-11-09",
+        "week_end": "2025-11-15",
+        "metrics": {
+          "total_orders": 6434,
+          "total_sales": 490318.12,
+          "aov": 76.21,
+          "error_rate": 2.87,
+          "inaccurate_orders": 110,
+          "cancelled_orders": 55,
+          "missed_orders": 18,
+          "downtime_pct": 0.06,
+          "avg_wait_time": 2.8,
+          "one_star_pct": 0.3,
+          "avg_rating": 4.81
+        },
+        "platform_breakdown": [
+          {
+            "platform": "DoorDash",
+            "orders": 2895,
+            "sales": 220643.15,
+            "error_rate": 2.64
+          },
+          {
+            "platform": "UberEats",
+            "orders": 2251,
+            "sales": 171611.34,
+            "error_rate": 3.21
+          },
+          {
+            "platform": "Grubhub",
+            "orders": 1286,
+            "sales": 98063.62,
+            "error_rate": 2.79
+          }
+        ]
+      },
+      {
+        "week_label": "3 Weeks Ago",
+        "week_start": "2025-11-02",
+        "week_end": "2025-11-08",
+        "metrics": {
+          "total_orders": 6617,
+          "total_sales": 504827.18,
+          "aov": 76.29,
+          "error_rate": 3.0,
+          "inaccurate_orders": 119,
+          "cancelled_orders": 59,
+          "missed_orders": 19,
+          "downtime_pct": 0.06,
+          "avg_wait_time": 2.8,
+          "one_star_pct": 0.3,
+          "avg_rating": 4.88
+        },
+        "platform_breakdown": [
+          {
+            "platform": "DoorDash",
+            "orders": 2977,
+            "sales": 227172.23,
+            "error_rate": 3.07
+          },
+          {
+            "platform": "UberEats",
+            "orders": 2315,
+            "sales": 176689.51,
+            "error_rate": 3.37
+          },
+          {
+            "platform": "Grubhub",
+            "orders": 1323,
+            "sales": 100965.44,
+            "error_rate": 2.9
+          }
+        ]
+      }
+    ],
+    "trend_summary": {
+      "orders": {
+        "direction": "stable",
+        "pct_change": 1.3,
+        "status": "neutral",
+        "4week_pattern": "declining"
+      },
+      "sales": {
+        "direction": "down",
+        "pct_change": 4.8,
+        "status": "bad",
+        "4week_pattern": "declining"
+      },
+      "error_rate": {
+        "direction": "down",
+        "pct_change": 3.7,
+        "status": "good",
+        "4week_pattern": "stable"
+      },
+      "wait_time": {
+        "direction": "down",
+        "pct_change": 3.7,
+        "status": "good"
+      },
+      "downtime": {
+        "direction": "stable",
+        "pct_change": 0.0,
+        "status": "neutral"
+      },
+      "rating": {
+        "direction": "stable",
+        "pct_change": 1.5,
+        "status": "neutral"
+      }
+    },
+    "last_updated": "2025-11-29T00:57:57.628902"
+  },
+  "('New York - Broadway', 'dintaifung')": {
+    "store_id": "nyc",
+    "b_name": "New York - Broadway",
+    "chain": "dintaifung",
+    "weekly_trends": [
+      {
+        "week_label": "This Week",
+        "week_start": "2025-11-23",
+        "week_end": "2025-11-29",
+        "metrics": {
+          "total_orders": 8976,
+          "total_sales": 532474.92,
+          "aov": 59.32,
+          "error_rate": 9.08,
+          "inaccurate_orders": 489,
+          "cancelled_orders": 244,
+          "missed_orders": 81,
+          "downtime_pct": 0.12,
+          "avg_wait_time": 3.1,
+          "one_star_pct": 0.8,
+          "avg_rating": 4.68
+        },
+        "platform_breakdown": [
+          {
+            "platform": "DoorDash",
+            "orders": 4039,
+            "sales": 239613.71,
+            "error_rate": 8.68
+          },
+          {
+            "platform": "UberEats",
+            "orders": 3141,
+            "sales": 186366.22,
+            "error_rate": 9.78
+          },
+          {
+            "platform": "Grubhub",
+            "orders": 1795,
+            "sales": 106494.98,
+            "error_rate": 8.38
+          }
+        ]
+      },
+      {
+        "week_label": "Last Week",
+        "week_start": "2025-11-16",
+        "week_end": "2025-11-22",
+        "metrics": {
+          "total_orders": 8916,
+          "total_sales": 534234.04,
+          "aov": 59.92,
+          "error_rate": 8.76,
+          "inaccurate_orders": 468,
+          "cancelled_orders": 234,
+          "missed_orders": 78,
+          "downtime_pct": 0.12,
+          "avg_wait_time": 3.1,
+          "one_star_pct": 0.8,
+          "avg_rating": 4.69
+        },
+        "platform_breakdown": [
+          {
+            "platform": "DoorDash",
+            "orders": 4012,
+            "sales": 240405.32,
+            "error_rate": 9.16
+          },
+          {
+            "platform": "UberEats",
+            "orders": 3120,
+            "sales": 186981.91,
+            "error_rate": 8.61
+          },
+          {
+            "platform": "Grubhub",
+            "orders": 1783,
+            "sales": 106846.81,
+            "error_rate": 8.11
+          }
+        ]
+      },
+      {
+        "week_label": "2 Weeks Ago",
+        "week_start": "2025-11-09",
+        "week_end": "2025-11-15",
+        "metrics": {
+          "total_orders": 9027,
+          "total_sales": 538860.59,
+          "aov": 59.69,
+          "error_rate": 8.49,
+          "inaccurate_orders": 459,
+          "cancelled_orders": 229,
+          "missed_orders": 76,
+          "downtime_pct": 0.12,
+          "avg_wait_time": 3.0,
+          "one_star_pct": 0.8,
+          "avg_rating": 4.69
+        },
+        "platform_breakdown": [
+          {
+            "platform": "DoorDash",
+            "orders": 4062,
+            "sales": 242487.27,
+            "error_rate": 7.7
+          },
+          {
+            "platform": "UberEats",
+            "orders": 3159,
+            "sales": 188601.21,
+            "error_rate": 8.6
+          },
+          {
+            "platform": "Grubhub",
+            "orders": 1805,
+            "sales": 107772.12,
+            "error_rate": 7.67
+          }
+        ]
+      },
+      {
+        "week_label": "3 Weeks Ago",
+        "week_start": "2025-11-02",
+        "week_end": "2025-11-08",
+        "metrics": {
+          "total_orders": 8888,
+          "total_sales": 542116.0,
+          "aov": 60.99,
+          "error_rate": 8.21,
+          "inaccurate_orders": 437,
+          "cancelled_orders": 218,
+          "missed_orders": 72,
+          "downtime_pct": 0.12,
+          "avg_wait_time": 2.9,
+          "one_star_pct": 0.7,
+          "avg_rating": 4.76
+        },
+        "platform_breakdown": [
+          {
+            "platform": "DoorDash",
+            "orders": 3999,
+            "sales": 243952.2,
+            "error_rate": 8.14
+          },
+          {
+            "platform": "UberEats",
+            "orders": 3110,
+            "sales": 189740.6,
+            "error_rate": 8.23
+          },
+          {
+            "platform": "Grubhub",
+            "orders": 1777,
+            "sales": 108423.2,
+            "error_rate": 7.38
+          }
+        ]
+      }
+    ],
+    "trend_summary": {
+      "orders": {
+        "direction": "stable",
+        "pct_change": 0.7,
+        "status": "neutral",
+        "4week_pattern": "stable"
+      },
+      "sales": {
+        "direction": "stable",
+        "pct_change": 0.3,
+        "status": "neutral",
+        "4week_pattern": "stable"
+      },
+      "error_rate": {
+        "direction": "up",
+        "pct_change": 3.7,
+        "status": "bad",
+        "4week_pattern": "stable"
+      },
+      "wait_time": {
+        "direction": "stable",
+        "pct_change": 0.0,
+        "status": "neutral"
+      },
+      "downtime": {
+        "direction": "stable",
+        "pct_change": 0.0,
+        "status": "neutral"
+      },
+      "rating": {
+        "direction": "stable",
+        "pct_change": 0.2,
+        "status": "neutral"
+      }
+    },
+    "last_updated": "2025-11-29T00:57:57.628945"
+  },
+  "('1205 - Pike St,Seattle,WA', 'Daves')": {
+    "store_id": "seattle",
+    "b_name": "1205 - Pike St,Seattle,WA",
+    "chain": "Daves",
+    "weekly_trends": [
+      {
+        "week_label": "This Week",
+        "week_start": "2025-11-23",
+        "week_end": "2025-11-29",
+        "metrics": {
+          "total_orders": 6547,
+          "total_sales": 294891.16,
+          "aov": 45.04,
+          "error_rate": 4.79,
+          "inaccurate_orders": 188,
+          "cancelled_orders": 94,
+          "missed_orders": 31,
+          "downtime_pct": 0.08,
+          "avg_wait_time": 2.8,
+          "one_star_pct": 0.5,
+          "avg_rating": 4.84
+        },
+        "platform_breakdown": [
+          {
+            "platform": "DoorDash",
+            "orders": 2946,
+            "sales": 132701.02,
+            "error_rate": 4.8
+          },
+          {
+            "platform": "UberEats",
+            "orders": 2291,
+            "sales": 103211.91,
+            "error_rate": 4.64
+          },
+          {
+            "platform": "Grubhub",
+            "orders": 1309,
+            "sales": 58978.23,
+            "error_rate": 4.12
+          }
+        ]
+      },
+      {
+        "week_label": "Last Week",
+        "week_start": "2025-11-16",
+        "week_end": "2025-11-22",
+        "metrics": {
+          "total_orders": 6079,
+          "total_sales": 312777.86,
+          "aov": 51.45,
+          "error_rate": 4.81,
+          "inaccurate_orders": 175,
+          "cancelled_orders": 87,
+          "missed_orders": 29,
+          "downtime_pct": 0.08,
+          "avg_wait_time": 2.8,
+          "one_star_pct": 0.5,
+          "avg_rating": 4.84
+        },
+        "platform_breakdown": [
+          {
+            "platform": "DoorDash",
+            "orders": 2735,
+            "sales": 140750.04,
+            "error_rate": 4.84
+          },
+          {
+            "platform": "UberEats",
+            "orders": 2127,
+            "sales": 109472.25,
+            "error_rate": 5.5
+          },
+          {
+            "platform": "Grubhub",
+            "orders": 1215,
+            "sales": 62555.57,
+            "error_rate": 4.92
+          }
+        ]
+      },
+      {
+        "week_label": "2 Weeks Ago",
+        "week_start": "2025-11-09",
+        "week_end": "2025-11-15",
+        "metrics": {
+          "total_orders": 5977,
+          "total_sales": 317352.51,
+          "aov": 53.1,
+          "error_rate": 4.8,
+          "inaccurate_orders": 172,
+          "cancelled_orders": 86,
+          "missed_orders": 28,
+          "downtime_pct": 0.08,
+          "avg_wait_time": 2.8,
+          "one_star_pct": 0.5,
+          "avg_rating": 4.75
+        },
+        "platform_breakdown": [
+          {
+            "platform": "DoorDash",
+            "orders": 2689,
+            "sales": 142808.63,
+            "error_rate": 4.74
+          },
+          {
+            "platform": "UberEats",
+            "orders": 2091,
+            "sales": 111073.38,
+            "error_rate": 5.0
+          },
+          {
+            "platform": "Grubhub",
+            "orders": 1195,
+            "sales": 63470.5,
+            "error_rate": 5.0
+          }
+        ]
+      },
+      {
+        "week_label": "3 Weeks Ago",
+        "week_start": "2025-11-02",
+        "week_end": "2025-11-08",
+        "metrics": {
+          "total_orders": 6873,
+          "total_sales": 294922.91,
+          "aov": 42.91,
+          "error_rate": 4.78,
+          "inaccurate_orders": 197,
+          "cancelled_orders": 98,
+          "missed_orders": 32,
+          "downtime_pct": 0.08,
+          "avg_wait_time": 2.8,
+          "one_star_pct": 0.5,
+          "avg_rating": 4.77
+        },
+        "platform_breakdown": [
+          {
+            "platform": "DoorDash",
+            "orders": 3092,
+            "sales": 132715.31,
+            "error_rate": 4.91
+          },
+          {
+            "platform": "UberEats",
+            "orders": 2405,
+            "sales": 103223.02,
+            "error_rate": 5.12
+          },
+          {
+            "platform": "Grubhub",
+            "orders": 1374,
+            "sales": 58984.58,
+            "error_rate": 4.21
+          }
+        ]
+      }
+    ],
+    "trend_summary": {
+      "orders": {
+        "direction": "up",
+        "pct_change": 7.7,
+        "status": "good",
+        "4week_pattern": "stable"
+      },
+      "sales": {
+        "direction": "down",
+        "pct_change": 5.7,
+        "status": "bad",
+        "4week_pattern": "stable"
+      },
+      "error_rate": {
+        "direction": "stable",
+        "pct_change": 0.4,
+        "status": "neutral",
+        "4week_pattern": "stable"
+      },
+      "wait_time": {
+        "direction": "stable",
+        "pct_change": 0.0,
+        "status": "neutral"
+      },
+      "downtime": {
+        "direction": "stable",
+        "pct_change": 0.0,
+        "status": "neutral"
+      },
+      "rating": {
+        "direction": "stable",
+        "pct_change": 0.0,
+        "status": "neutral"
+      }
+    },
+    "last_updated": "2025-11-29T00:57:57.628981"
+  }
+}
